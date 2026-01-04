@@ -1,0 +1,4 @@
+chicken, 300
+momo, 250
+daal, 250.0
+momo, 150.0
