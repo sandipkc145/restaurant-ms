@@ -76,8 +76,9 @@ This project was built to demonstrate:
 - Collaborative software development and system architecture design.
 
 👥 **Contributors**  
-- Oshna Maharjan  
-- Mohan Shrestha  
-- Roshan Sharma  
-- Sandip K.C. (Documentation & Readme)
+- [Oshna Maharjan](https://github.com/oshnamaharjan03-dot)
+- Mohan Shrestha
+- Roshan Sharma
+- [Sandip K.C.](https://sandipkc145.github.io)
+
 
