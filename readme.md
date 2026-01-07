@@ -77,8 +77,9 @@ This project was built to demonstrate:
 
 👥 **Contributors**  
 - [Oshna Maharjan](https://github.com/oshnamaharjan03-dot)
-- Mohan Shrestha
-- Roshan Sharma
+- [Mohan Shrestha](https://github.com/Mohan-max7)
+- [Roshan Sharma](https://github.com/roshansharma44)
 - [Sandip K.C.](https://sandipkc145.github.io)
+
 
 
